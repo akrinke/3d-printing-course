@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="1272.2876"
+   height="736"
+   viewBox="0 0 1272.2876 736"
+   sodipodi:docname="tinkercad-plate-with-screw-holes-combined.svg"
+   xml:space="preserve"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   inkscape:export-filename="tinkercad-plate-with-screw-holes-combined.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1" /><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:export-bgcolor="#ffffffff"
+     inkscape:zoom="0.41610054"
+     inkscape:cx="597.21143"
+     inkscape:cy="635.66367"
+     inkscape:window-width="2479"
+     inkscape:window-height="1412"
+     inkscape:window-x="81"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" /><g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1"
+     transform="translate(396.28763)"><image
+       width="876"
+       height="736"
+       preserveAspectRatio="none"
+       xlink:href="tinkercad-plate-with-screw-holes.png"
+       id="image1" /><image
+       width="265"
+       height="342"
+       preserveAspectRatio="none"
+       xlink:href="tinkercad-screw-hole-detail.png"
+       id="image1-3"
+       x="-396.28763"
+       y="197" /></g></svg>
