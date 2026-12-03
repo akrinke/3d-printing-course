@@ -28,7 +28,7 @@ Heute erstellen wir ein Labyrinth, in dem sich eine Kugel bewegen kann. Du kanns
 
     ![](tinkercad-baseplate.png)
 
-4. Für die äußeren Wände verwenden wir ebenfalls Quader. Erstelle zunächst eine einzelne Wand mit einer Länge von **80&nbnsp;mm**, einer Dicke von **1,5&nbsp;mm** und einer Höhe von **10&nbsp;mm**.
+4. Für die äußeren Wände verwenden wir ebenfalls Quader. Erstelle zunächst eine einzelne Wand mit einer Länge von **80&nbsp;mm**, einer Dicke von **1,5&nbsp;mm** und einer Höhe von **10&nbsp;mm**.
 
 5. Kopiere die Wand dreimal, sodass du **insgesamt vier Wände** hast. Ordne die Wände so auf der Grundplatte an, dass sie sich an den Ecken und mit der Platte überlappen. Das Ergebnis sollte wie in den folgenden beiden Bildern aussehen:
 
