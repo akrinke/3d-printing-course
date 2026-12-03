@@ -1,8 +1,8 @@
 module github.com/akrinke/3d-printing-course
 
-go 1.24.6
+go 1.25
 
 require (
-	github.com/alex-shpak/hugo-book v0.0.0-20260316112600-751bde097bc9 // indirect
+	github.com/alex-shpak/hugo-book v0.16.0 // indirect
 	github.com/hugomods/images v0.12.3 // indirect
 )

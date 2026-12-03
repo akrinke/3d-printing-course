@@ -1,5 +1,5 @@
 baseURL = 'https://idee-3.de/'
-languageCode = 'de-DE'
+locale = 'de-DE'
 title = '3D-Druck-Kurs'
 
 # Book configuration
@@ -12,12 +12,16 @@ BookMenuBundle = '/menu'
   [caches.images]
     dir = ':cacheDir/images'
 
-[imaging]
+[imaging.jpeg]
+  quality = 90
+[imaging.webp]
+  quality = 90
+[imaging.avif]
   quality = 90
 
 [languages]
   [languages.de]
-    languageName = 'Deutsch'
+    label = 'Deutsch'
     weight = 1
 
 [markup]
