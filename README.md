@@ -25,3 +25,5 @@ Die lokale Vorschau ist unter <http://localhost:1313/> erreichbar. Mit `hugo --m
 Das Theme kann mit `hugo mod get github.com/alex-shpak/hugo-book@latest` aktualisiert werden. Go-Module speichern die dabei aufgelöste Version in `go.mod` und die Prüfsummen in `go.sum`, damit nachfolgende Builds reproduzierbar bleiben.
 
 `layouts/_shortcodes/badge.html` erhält den in den Kursseiten verwendeten Badge-Shortcode, der in Hugo Book 0.16.0 nicht mehr enthalten ist.
+
+`layouts/_shortcodes/image.html` verwendet für zoombare Bilder (`{{< image src="image.png" >}}`) dieselbe WebP-Konvertierung wie Markdown-Bilder. Die WebP-Datei wird beim Build erzeugt und wiederverwendet; im Markdown bleibt der ursprüngliche Dateiname stehen. Bilder aus `static/` und externe Bild-URLs werden unverändert eingebunden.
